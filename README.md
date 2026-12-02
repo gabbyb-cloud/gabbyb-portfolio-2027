@@ -1,61 +1,47 @@
-# Full-Stack Software Engineer Portfolio
+# Gabby B. | Software Engineering Portfolio
 
-A responsive portfolio for **Gabby B.**, an Arizona-based full-stack software engineer working with **TypeScript, React, Node.js, PostgreSQL**, SaaS development, backend services, and automated testing.
+Obsidian & Titanium Sage — 2027 Executive Edition. A responsive, portrait-free portfolio for an Arizona-based full-stack software engineer working across development, test automation and quality engineering.
 
-[**View Live Portfolio**](https://gabbyb-cloud.github.io/gabbyb-portfolio-2027/)
+[View portfolio](https://gabbyb-cloud.github.io/gabbyb-portfolio-2027/)
 
-## Selected Projects
+## Selected projects
 
-- **[DocuLens](https://github.com/gabbyb-cloud/doculens)** — React and TypeScript invoice data extraction, editable structured results, Express API, Zod validation, and automated testing. Demo mode is deterministic; optional AI mode is clearly identified.
-- **[Ticket Desk QA](https://github.com/gabbyb-cloud/ticket-desk-qa-portfolio)** — TypeScript, Express, and Playwright API/browser tests covering authentication, authorization, CSRF, validation, and workflows, supported by GitHub Actions.
-- **[Order Fulfillment](https://github.com/gabbyb-cloud/order-fulfillment-temporal)** — Python, FastAPI, PostgreSQL, and Temporal for durable workflow orchestration, retries, compensation, and recovery.
-- **[Verbose Fortnight](https://github.com/gabbyb-cloud/verbose-fortnight)** — Open-source Python testing challenges focused on reproducible defect investigation and authorization.
-- **[Linux Operations Lab](https://github.com/gabbyb-cloud/linux-operations-lab)** — Linux service diagnosis, Bash checks, networking, and recovery verification.
+- [DocuLens](https://github.com/gabbyb-cloud/doculens) — React and TypeScript invoice extraction from plain text, editable results, schema validation and JSON export. Deterministic demo mode; optional AI mode is separate.
+- [Ticket Desk QA](https://github.com/gabbyb-cloud/ticket-desk-qa-portfolio) — Playwright API/Chromium testing for authentication, authorization, CSRF, validation and workflows. See the repository for CI evidence and historical local test scope.
+- [Order Fulfillment](https://github.com/gabbyb-cloud/order-fulfillment-temporal) — Python, FastAPI, PostgreSQL and Temporal for durable workflows, retries, compensation and recovery.
+- [Verbose Fortnight](https://github.com/gabbyb-cloud/verbose-fortnight) — Open-source Python testing challenges, reproducible defect investigation and authorization boundaries.
+- [Linux Operations Lab](https://github.com/gabbyb-cloud/linux-operations-lab) — Linux service diagnosis, Bash checks, networking and recovery verification.
 
-## Skills and Tools
+## Open-source contributions
 
-**Languages and frameworks:** TypeScript, JavaScript, Python, SQL, React, Next.js, Node.js, Express, FastAPI.
+Status as of December 2, 2026: submitted, not merged. Local verification scope and AI assistance disclosures are documented in the linked pull requests.
 
-**Testing and security:** Playwright, Vitest, pytest, Zod, API testing, authentication, authorization, and validation.
+- [RTC Tools #1964](https://github.com/rtc-tools/rtc-tools/pull/1964) — NetCDF fill-value regression tests.
+- [Market Data Sanity Checker #369](https://github.com/pacocartones/market-data-sanity-checker/pull/369) — Configurable stale-price threshold regression tests.
+- [PromptPrinter #517](https://github.com/BajKasum/PromptPrinter/pull/517) — Timezone-safe article date tests.
 
-**Systems and tooling:** PostgreSQL, SQLite, Docker, Git, Linux, REST APIs, and GitHub Actions.
+## Skills and tools
 
-*These are technologies used across the author's work, not a claim of equal proficiency or production certification.*
+- Languages and frameworks: TypeScript, JavaScript, Python, SQL, React, Next.js, Node.js, Express, FastAPI.
+- Testing and quality: Playwright, Vitest, pytest, Zod, API testing, authentication, authorization, validation.
+- Systems and tooling: PostgreSQL, SQLite, Docker, Git, Linux, REST APIs, GitHub Actions.
 
-## Portfolio Implementation
+These are technologies used across the author's work, not claims of equal proficiency or certification.
 
-- Single-page semantic HTML and responsive CSS.
-- No frontend frameworks, build tools, or application runtime dependencies.
-- Keyboard-accessible navigation with visible focus states.
-- Reduced-motion support.
-- DocuLens screenshot demonstrating synthetic invoice data.
+## Implementation
 
-## Project Structure
+- Semantic single-page HTML, responsive CSS and small inline JavaScript for the mobile navigation.
+- Native expandable technical details; navigation remains available with JavaScript disabled.
+- Visible keyboard focus and reduced-motion support.
+- No external runtime dependencies, tracking scripts or external resources loaded on initial rendering.
+- Open `index.html` locally to preview. No build or installation required.
+- Existing `404.html`, `robots.txt`, `sitemap.xml` and `assets/` can remain unchanged; the redesigned homepage does not require the old image asset.
 
-```text
-gabbyb-portfolio-2027/
-│
-├── index.html
-├── 404.html
-├── robots.txt
-├── sitemap.xml
-├── README.md
-│
-└── assets/
-    └── doculens-portfolio-cropped.webp
-```
-
-## Local Preview
-
-Clone this repository and open `index.html` directly in your browser. No additional setup or extensions are required.
+Portfolio demonstrations are not represented as production deployments.
 
 ## Contact
 
-Open to remote full-stack, backend, and software engineering opportunities.
+Open to remote software engineering, QA automation and technical support opportunities.
 
-- **GitHub:** [gabbyb-cloud](https://github.com/gabbyb-cloud)
-- **Email:** [gabbybcloud@proton.me](mailto:gabbybcloud@proton.me)
-
----
-
-Portfolio demonstrations are not represented as production deployments. Proprietary commercial work, source code, and operational evidence remain private.
+- [LinkedIn](https://www.linkedin.com/in/gabbyb-cloud)
+- [GitHub](https://github.com/gabbyb-cloud)
