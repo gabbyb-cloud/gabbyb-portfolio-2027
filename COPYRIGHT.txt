@@ -1,0 +1,15 @@
+Copyright and Rights Reservation
+
+Copyright © 2026 gabbyb-cloud. All rights reserved as to copyrightable original materials owned by the copyright holder.
+
+This professional portfolio is provided for professional evaluation, educational demonstration and informational purposes.
+
+Except as permitted by applicable law, GitHub's Terms of Service, existing licenses or separate written authorization, no additional permission is granted to reproduce, redistribute, modify or commercially exploit the copyright holder's original materials.
+
+Third-party software, open-source source materials and contributor-owned content remain subject to their respective licenses and ownership rights.
+
+Nothing in this notice restricts permissions already granted under applicable open-source licenses.
+
+See PROJECT-NOTICES.txt and ZOD-LICENSE.txt for applicable source-project and dependency license notices.
+
+Licensing inquiries may be directed to the copyright holder through the GitHub profile associated with this repository.

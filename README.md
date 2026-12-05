@@ -1,43 +1,30 @@
-# Gabby B. | Software Engineering Portfolio
+# Gabby B. | Interactive Engineering Edition 2027
 
-Obsidian & Titanium Sage — 2027 Executive Edition. A responsive, portrait-free portfolio for an Arizona-based full-stack software engineer working across development, test automation and quality engineering.
+Imperial Amethyst & Glacier Cyan. A responsive software engineering portfolio focused on full-stack development, test automation and quality engineering.
 
 [View portfolio](https://gabbyb-cloud.github.io/gabbyb-portfolio-2027/)
 
 ## Selected projects
 
-- [DocuLens](https://github.com/gabbyb-cloud/doculens) — React and TypeScript invoice extraction from plain text, editable results, schema validation and JSON export. Deterministic demo mode; optional AI mode is separate.
-- [Ticket Desk QA](https://github.com/gabbyb-cloud/ticket-desk-qa-portfolio) — Playwright API/Chromium testing for authentication, authorization, CSRF, validation and workflows. See the repository for CI evidence and historical local test scope.
-- [Order Fulfillment](https://github.com/gabbyb-cloud/order-fulfillment-temporal) — Python, FastAPI, PostgreSQL and Temporal for durable workflows, retries, compensation and recovery.
-- [Verbose Fortnight](https://github.com/gabbyb-cloud/verbose-fortnight) — Open-source Python testing challenges, reproducible defect investigation and authorization boundaries.
-- [Linux Operations Lab](https://github.com/gabbyb-cloud/linux-operations-lab) — Linux service diagnosis, Bash checks, networking and recovery verification.
+- [DocuLens](https://github.com/gabbyb-cloud/doculens): original deterministic plain-text parser and Zod schema validation, editable results and local prototype JSON export. The demonstration does not provide AI inference, OCR or PDF extraction.
+- [Ticket Desk QA](https://github.com/gabbyb-cloud/ticket-desk-qa-portfolio): browser simulation of API and QA scenarios. Actual Playwright/CI evidence is linked separately.
+- [Order Fulfillment](https://github.com/gabbyb-cloud/order-fulfillment-temporal): browser simulation of Temporal workflow retries, compensation and recovery; no live worker, database, inventory or payment system.
+- [Verbose Fortnight](https://github.com/gabbyb-cloud/verbose-fortnight): historical authorization defect and contributor correction, modeled regression tests; no Python executes in the browser.
+- [Linux Operations Lab](https://github.com/gabbyb-cloud/linux-operations-lab): simulated service troubleshooting and recovery; no actual system commands execute.
 
 ## Open-source contributions
 
-Status as of December 2, 2026: submitted, not merged. Local verification scope and AI assistance disclosures are documented in the linked pull requests.
+Status snapshot December 5, 2026: [RTC Tools #1964](https://github.com/rtc-tools/rtc-tools/pull/1964) and [Market Data Sanity Checker #369](https://github.com/pacocartones/market-data-sanity-checker/pull/369) open; [PromptPrinter #517](https://github.com/BajKasum/PromptPrinter/pull/517) merged. See linked pull requests for historical test scope and AI assistance disclosures.
 
-- [RTC Tools #1964](https://github.com/rtc-tools/rtc-tools/pull/1964) — NetCDF fill-value regression tests.
-- [Market Data Sanity Checker #369](https://github.com/pacocartones/market-data-sanity-checker/pull/369) — Configurable stale-price threshold regression tests.
-- [PromptPrinter #517](https://github.com/BajKasum/PromptPrinter/pull/517) — Timezone-safe article date tests.
+## Implementation and privacy
 
-## Skills and tools
+Six self-contained HTML pages, responsive CSS and inline scripts restricted by hash-based Content Security Policy. Zod 4.6.7 is bundled locally. No external runtime dependencies, network calls, tracking scripts, real authentication, production services or storage of submitted data are required. External links are user-initiated. Use fictional sample data only. Downloaded prototype JSON remains on the user's device. Open `index.html` locally to preview; no installation or build is required.
 
-- Languages and frameworks: TypeScript, JavaScript, Python, SQL, React, Next.js, Node.js, Express, FastAPI.
-- Testing and quality: Playwright, Vitest, pytest, Zod, API testing, authentication, authorization, validation.
-- Systems and tooling: PostgreSQL, SQLite, Docker, Git, Linux, REST APIs, GitHub Actions.
+Source-project and third-party license notices are in `PROJECT-NOTICES.txt` and `ZOD-LICENSE.txt`. Original repositories retain their respective licensing terms. The portfolio is not a production deployment of the featured applications.
 
-These are technologies used across the author's work, not claims of equal proficiency or certification.
+## Copyright and licensing
 
-## Implementation
-
-- Semantic single-page HTML, responsive CSS and small inline JavaScript for the mobile navigation.
-- Native expandable technical details; navigation remains available with JavaScript disabled.
-- Visible keyboard focus and reduced-motion support.
-- No external runtime dependencies, tracking scripts or external resources loaded on initial rendering.
-- Open `index.html` locally to preview. No build or installation required.
-- Existing `404.html`, `robots.txt`, `sitemap.xml` and `assets/` can remain unchanged; the redesigned homepage does not require the old image asset.
-
-Portfolio demonstrations are not represented as production deployments.
+Copyright © 2026 gabbyb-cloud. All rights reserved as to copyrightable original materials owned by the copyright holder. See [Copyright and rights reservation](COPYRIGHT.txt). Existing MIT permissions and contributor rights are unchanged; see [source-project notices](PROJECT-NOTICES.txt) and [Zod license](ZOD-LICENSE.txt). No blanket open-source license is granted for the portfolio's original materials.
 
 ## Contact
 
