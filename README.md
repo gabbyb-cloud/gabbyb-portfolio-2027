@@ -14,7 +14,13 @@ Imperial Amethyst & Glacier Cyan. A responsive software engineering portfolio fo
 
 ## Open-source contributions
 
-Status snapshot December 5, 2026: [RTC Tools #1964](https://github.com/rtc-tools/rtc-tools/pull/1964) and [Market Data Sanity Checker #369](https://github.com/pacocartones/market-data-sanity-checker/pull/369) open; [PromptPrinter #517](https://github.com/BajKasum/PromptPrinter/pull/517) merged. See linked pull requests for historical test scope and AI assistance disclosures.
+Status verified December 9, 2026: all three listed contributions have merged.
+
+- [RTC-Tools #1964](https://github.com/rtc-tools/rtc-tools/pull/1964) — merged December 9, 2026; [issue #1893](https://github.com/rtc-tools/rtc-tools/issues/1893) resolved. NetCDF NaN fill-value regression coverage for ensemble and non-ensemble exports, reusable assertion helper, 16/16 local post-rebase tests, 4/4 targeted mutations detected, Ruff 0.14.6 lint and formatting passed, DCO verified and [final GitHub CI passed](https://github.com/rtc-tools/rtc-tools/actions/runs/48315781841). No production changes or new dependencies in the contribution. The full local suite was not rerun after rebasing. ChatGPT assisted engineering analysis, implementation guidance and verification procedure preparation; the contributor executed local tests and Git operations.
+- [Market Data Sanity Checker #369](https://github.com/pacocartones/market-data-sanity-checker/pull/369) — merged December 7, 2026; custom stale-price threshold regression coverage.
+- [PromptPrinter #517](https://github.com/BajKasum/PromptPrinter/pull/517) — merged December 3, 2026; timezone-safe article date regression coverage.
+
+See linked pull requests for historical test scope and AI assistance disclosures.
 
 ## Implementation and privacy
 
