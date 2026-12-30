@@ -6,7 +6,7 @@ A responsive professional portfolio showcasing application development, quality 
 
 ## Explore my work
 
-The website organizes selected public projects, interactive demonstrations, engineering evidence, professional experience and contact information. See the [GitHub profile](https://github.com/gabbyb-cloud) for current project links and external contributions.
+The website organizes selected public projects, interactive demonstrations, engineering evidence, technical skills and contact information. See the [GitHub profile](https://github.com/gabbyb-cloud) for current project links and external contributions.
 
 ## Implementation
 
